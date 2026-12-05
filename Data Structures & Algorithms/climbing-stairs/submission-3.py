@@ -1,0 +1,6 @@
+class Solution:
+    dico = {1 : 1, 2 : 2}
+    def climbStairs(self, n: int) -> int:
+        if n not in self.dico :
+            self.dico[n] = self.climbStairs(n-2) + self.climbStairs(n-1)
+        return self.dico[n]
